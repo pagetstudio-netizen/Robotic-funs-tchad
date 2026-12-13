@@ -1,0 +1,34 @@
+- [WestPay Integration](westpay-integration.md) — Redirect-based deposit flow + HMAC webhook; per-country API keys for withdrawals; secrets only (never in code/DB).
+- [SendavaPay integration](sendavapay-integration.md) — Payin deposit flow: backend creates+initiates, user phone auto-used, OTP/redirect handled, webhook HMAC verified.
+- [Imported database setup](imported-database-setup.md) — Preserve an existing Replit session table when applying a first-run Drizzle schema.
+- [Database hosting choice](database-hosting-choice.md) — Supabase is the shared database; the Replit data copy is verified and both runtimes prefer it.
+- [Plesk GitHub deployment](plesk-github-deployment.md) — Build on Plesk after each source pull; keep generated dist output out of Git.
+- [Login privacy](login-privacy.md) — Do not persist passwords or phone numbers in browser storage; privacy scans classify remembered phone numbers as sensitive.
+- [Brand theme isolation](brand-theme-isolation.md) — Apply RoboticsFund branding to every route except `/robotpay`; preserve RobotPay’s original theme.
+- [Dashboard language and catalog](dashboard-language-and-catalog.md) — Keep the site in French, leave browser tabs/chrome untouched, and show real active products with FCFA values.
+- [Robot product artwork](robot-product-art.md) — Use built-in robot images for products; homepage cards show the matching Robot-N alias without renaming stored products.
+- [Empty-state illustration](empty-state-illustration.md) — Use the user's uploaded illustration for genuine empty results across user, Admin, Banker, and RobotPay views; leave loading, errors, and payment progress unchanged.
+- [InPay callback classification](inpay-callbacks.md) — InPay payin and payout callbacks can both include order_number; classify using the merchant reference prefix first.
+- [InPay IP whitelist](inpay-ip-whitelist.md) — InPay rejects API calls with errno 5 until the server's public egress IP is whitelisted.
+- [AshtechPay integration](ashtechpay-burkina.md) — Use the AshTech profile ID bound to the Bearer key, not the app customer's ID.
+- [PPayPros live validation](ppaypros-live-validation.md) — Keep payin/payout disabled until the XOF amount scale and mobile-wallet payout compatibility are verified with the merchant.
+- [Toast appearance](toast-notifications.md) — Keep John Deere toasts as compact, centered charcoal popups with a white exclamation and copy; leave RobotPay's legacy toast style unchanged.
+- [Transaction history rules](transaction-history-rules.md) — User histories omit provider names; deposits show no fees; admins search by the shared `deqmsll` order number.
+- [DrimPay integration](drimpay-integration.md) — Keep credentials in server Secrets, activate per country, and retain guarded, idempotent payment reconciliation.
+- [Gift-code redemption feedback](gift-code-redemption.md) — After a confirmed claim, show chest feedback immediately; refresh the account balance in the background.
+- [Mobile screenshot scale](mobile-screenshot-scale.md) — Derive CSS viewport dimensions from original phone captures; chat thumbnails are not CSS pixels.
+- [Responsive clip paths](responsive-clip-paths.md) — CSS `path()` in Chromium rejects percentage coordinates; use an object-bounding-box SVG clip for responsive curves.
+- [Screenshot artwork extraction](screenshot-artwork-extraction.md) — Crop distinctive artwork from original captures, isolate its silhouette, and animate surrounding layers separately.
+- [Fortune wheel artwork](fortune-wheel-artwork.md) — Use the real wheel artwork from the user’s reference instead of CSS-drawn coin or GO graphics.
+- [Fortune wheel turns](fortune-wheel-spins.md) — Turns come from referred-user paid product purchases or admin grants; prizes credit the deposit balance, not check-in.
+- [Withdrawal account editing](withdrawal-account-editing.md) — Each user has one editable primary withdrawal account; keep operators sourced from Admin-configured countries.
+- [Chad-only market](chad-only-market.md) — Only TD is active for new operations; use Airtel Money and Moov Money Tchad while preserving legacy records.
+- [Product stock limits](activity-product-purchase-rules.md) — Keep optional stock caps per product and count distinct non-admin purchasers.
+- [Daily login bonus](daily-login-bonus.md) — Claim 50 FCFA once per 24 hours into the deposit balance.
+- [Withdrawal product eligibility](withdrawal-product-eligibility.md) — Withdrawals require at least one active product position with time remaining.
+- [Revoked product visibility](revoked-product-visibility.md) — Hide admin-revoked positions from user lists while retaining their record and distinguishing them from completed products.
+- [Referral commission eligibility](referral-commission-policy.md) — Pay referral commissions only on the referred user's first paid product purchase.
+- [Product payout policy](product-payout-policy.md) — Credit a single product category automatically every 24 hours at the purchase time.
+- [Balance separation](balance-separation.md) — Keep non-withdrawable deposits and bonuses separate from withdrawable earnings and commissions.
+- [Authentication viewport](authentication-viewport.md) — Keep login and registration fixed without page scrolling; use the supplied phone, lock, and account field icons.
+- [Vite production CSS minifier](vite-css-minifier.md) — Keep esbuild CSS minification because Lightning CSS fails on generated Tailwind selectors.

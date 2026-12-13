@@ -42,7 +42,7 @@ npm ci --include=dev
 npm run build
 ```
 
-Puis redémarrer l’application Node.js dans Plesk et vérifier les journaux ainsi que le domaine HTTPS. Ne pas demander à Plesk de redémarrer l’application avant que la compilation soit terminée.
+Le verrouillage npm utilise le registre public `registry.npmjs.org`, accessible depuis Plesk. Puis redémarrer l’application Node.js dans Plesk et vérifier les journaux ainsi que le domaine HTTPS. Ne pas demander à Plesk de redémarrer l’application avant que la compilation soit terminée.
 
 ## 3. Variables d’environnement
 

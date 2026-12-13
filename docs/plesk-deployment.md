@@ -33,7 +33,7 @@ Le serveur écoute sur `PORT` fourni par Plesk. Ne pas fixer le port dans le cod
    npm run build
    ```
 
-   `--include=dev` installe Vite et les outils nécessaires au build. Attendre la fin de la compilation avant tout redémarrage.
+   `--include=dev` installe Vite et les outils nécessaires au build. Le fichier de verrouillage utilise le registre npm public, pas l’adresse interne de Replit. Attendre la fin de la compilation avant tout redémarrage.
 4. Redémarrer l’application Node.js dans Plesk.
 5. Vérifier la page d’accueil, la connexion et les journaux de l’application.
 
